@@ -68,8 +68,7 @@ Windows og Mac kan advare første gang, fordi programmet ikke kommer fra en buti
 ## Vigtigt
 
 - **Ring altid 112, når det haster.**
-- Teksterne er ikke gennemgået af fagfolk endnu. AI'en kan tage fejl, så brug aldrig dens svar alene, når det gælder liv og helbred.
-- Udgaven til Raspberry Pi er endnu ikke prøvet på en rigtig Raspberry Pi.
+- AI'en kan tage fejl, så brug aldrig dens svar alene, når det gælder liv og helbred.
 
 ## Må jeg give den videre?
 
