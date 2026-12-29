@@ -12,16 +12,40 @@ Homebase Zero er et gratis beredskabscenter til danske familier. Det kører på 
 
 ## Det kan den
 
+**Når det sker**
 - **Kriseplaner:** 15 situationer, fx strømsvigt, vandsvigt og storm, trin for trin med jeres egne tal.
 - **Førstehjælp:** 31 guider med tegninger.
-- **Nødlager:** Se, hvor mange døgn jeres vand, mad, varme og strøm rækker, og hvad der mangler.
-- **Familien:** Mødesteder, vigtige numre, medicin, kalender og en nødmappe til print.
-- **Kort og ruter:** Hent de lande, I har brug for, og find vej uden internet.
-- **Viden:** Hent fx Wikipedia, og søg i den uden internet.
-- **Spørg AI'en:** En AI, der kører på jeres egen computer og viser, hvor svaret kommer fra.
-- **Dokumenter og koder:** En låst boks til papirer og adgangskoder.
+- **Nødmappe og pakkelister:** Det vigtigste på papir, og hvad I skal have med, hvis I skal hjemmefra.
+- **Position til 112:** Se, hvor I er, så I kan sige det i telefonen.
+- **Radio og journal:** Frekvenser til P4 og walkie-talkie, og en journal over det, der sker.
 
-Kort, Viden og AI skal hentes én gang, mens I har internet.
+**Mad, vand og strøm**
+- **Nødlager:** Se, hvor mange døgn jeres vand, mad, varme og strøm rækker. Varer kan scannes med stregkode.
+- **Indkøb og madplan:** Se, hvad I mangler, og brug det først, der snart udløber.
+- **Fødevarer:** Kalorier og allergener fra DTU.
+- **Beredskabstest og påmindelser:** Se, hvor godt I er forberedt, og hvad der skal efterses.
+
+**Familien**
+- **Familie og plan:** Mødesteder, vigtige numre og hvem der gør hvad.
+- **Kalender, noter, tegnebræt og beskeder:** Fælles for hele familien på husets wi-fi.
+- **Medicin og sygdomme:** Jeres medicin og indlægssedler, og opslag på dansk.
+- **Dokumenter og koder:** Papirer og adgangskoder i en boks, der er låst med jeres egen kode.
+- **Eget login:** Til voksne og børn, så børn kun kan rette det, de må.
+
+**Viden og læring**
+- **Guides:** Over 100 guider, fx om knob, værktøj og livet uden strøm. I kan også skrive jeres egne.
+- **Viden:** Hent fx Wikipedia, og søg i den uden internet.
+- **Uddannelse:** 13 lektioner med quiz.
+- **Spørg AI'en:** En AI, der kører på jeres egen computer og viser, hvor svaret kommer fra.
+- **Oversættelse:** AI'en kan oversætte guider til fx engelsk, ukrainsk og arabisk.
+
+**Kort, vejr og fritid**
+- **Kort og ruter:** Hent de lande, I har brug for, og find vej uden internet.
+- **Vejr og varsler:** Fra DMI, når der er internet.
+- **Film, serier, musik og bøger:** Jeres egne filer, også når nettet er væk.
+- **På farten:** Kan også sættes op til campingvogn, båd eller bil.
+
+I vælger selv, hvad I vil have med. Kort, Viden og AI skal hentes én gang, mens I har internet.
 
 | Kriseplaner | Førstehjælp |
 |---|---|
