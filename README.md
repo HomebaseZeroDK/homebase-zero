@@ -41,6 +41,8 @@ Homebase Zero er et gratis beredskabscenter til danske familier. Det kører på 
 
 **Kort, vejr og fritid**
 - **Kort og ruter:** Hent de lande, I har brug for, og find vej uden internet.
+- **Hjertestartere:** Cirka 26.000 i Danmark fra hjertestarter.dk, med adresse, og hvornår de kan hentes. Også uden internet.
+- **Sikringsrum:** Se, hvor der er registreret sikringsrum, og læs, hvem de er til. De er ikke klar til brug i dag.
 - **Vejr og varsler:** Fra DMI, når der er internet.
 - **Film, serier, musik og bøger:** Jeres egne filer, også når nettet er væk.
 - **På farten:** Kan også sættes op til campingvogn, båd eller bil.
@@ -68,7 +70,8 @@ Windows og Mac kan advare første gang, fordi programmet ikke kommer fra en buti
 ## Vigtigt
 
 - **Ring altid 112, når det haster.**
-- AI'en kan tage fejl, så brug aldrig dens svar alene, når det gælder liv og helbred.
+- Teksterne er ikke gennemgået af fagfolk endnu. AI'en kan tage fejl, så brug aldrig dens svar alene, når det gælder liv og helbred.
+- Udgaven til Raspberry Pi er prøvet på Raspberry Pi OS i en efterligning af en Raspberry Pi 5, men endnu ikke på en rigtig.
 
 ## Må jeg give den videre?
 
