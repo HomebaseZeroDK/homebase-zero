@@ -6,7 +6,7 @@
 
 Homebase Zero er et gratis beredskabscenter til danske familier. Det kører på jeres egen computer og virker uden internet, når det først er sat op. Hele familien bruger det i browseren, også på telefonen over husets wi-fi.
 
-**[Hent den nyeste udgave](https://github.com/HomebaseZeroDK/homebase-zero/releases/latest)** til Windows, Mac (M1 eller nyere) eller Raspberry Pi (4 eller 5).
+**[Hent den nyeste udgave](https://github.com/HomebaseZeroDK/homebase-zero/releases/latest)** til Windows, Mac (også MacBook, med M1-chip eller nyere) eller Raspberry Pi (4 eller 5). Det virker på både bærbare og stationære computere.
 
 ![Forsiden viser, hvor mange døgn familien kan klare sig](billeder/forside.jpg)
 
